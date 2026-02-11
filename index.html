@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sathish Travels - Explore the World With Us</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="font-sans">
+    <!-- Navigation Bar -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <i class="fas fa-plane-departure text-sky-500 text-2xl mr-2"></i>
+                    <span class="text-2xl font-bold text-gray-800">sathish Travels</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-gray-700 hover:text-sky-500 transition-colors duration-300">Home</a>
+                    <a href="#destinations" class="nav-link text-gray-700 hover:text-sky-500 transition-colors duration-300">Destinations</a>
+                    <a href="#packages" class="nav-link text-gray-700 hover:text-sky-500 transition-colors duration-300">Packages</a>
+                    <a href="#contact" class="nav-link text-gray-700 hover:text-sky-500 transition-colors duration-300">Contact</a>
+                </div>
+                <button class="md:hidden text-gray-700">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section relative h-screen flex items-center justify-center text-white overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1920&q=80" alt="Travel Background" class="w-full h-full object-cover">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-sky-500/70 to-blue-600/70 z-10"></div>
+        <div class="relative z-20 text-center px-4 hero-content">
+            <h1 class="text-5xl md:text-7xl font-bold mb-4">Explore the World With Us</h1>
+            <p class="text-xl md:text-2xl mb-8">Discover breathtaking destinations and unforgettable experiences</p>
+            <a href="#destinations" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 inline-block">
+                Start Your Journey
+            </a>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Featured Destinations</h2>
+                <p class="text-gray-600 text-lg">Handpicked locations for your next adventure</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Destination Card 1 -->
+                <div class="destination-card bg-white rounded-xl shadow-lg overflow-hidden transform transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=600&q=80" alt="Swiss Alps" class="h-48 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Swiss Alps</h3>
+                        <p class="text-gray-600 mb-4">Experience majestic mountains, pristine lakes, and charming villages in the heart of Europe.</p>
+                        <div class="flex items-center text-orange-500">
+                            <i class="fas fa-star mr-1"></i>
+                            <span class="font-semibold">4.9/5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination Card 2 -->
+                <div class="destination-card bg-white rounded-xl shadow-lg overflow-hidden transform transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600&q=80" alt="Maldives" class="h-48 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Maldives</h3>
+                        <p class="text-gray-600 mb-4">Relax on white sandy beaches with crystal-clear waters and luxurious overwater bungalows.</p>
+                        <div class="flex items-center text-orange-500">
+                            <i class="fas fa-star mr-1"></i>
+                            <span class="font-semibold">5.0/5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination Card 3 -->
+                <div class="destination-card bg-white rounded-xl shadow-lg overflow-hidden transform transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=600&q=80" alt="Amazon Rainforest" class="h-48 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Amazon Rainforest</h3>
+                        <p class="text-gray-600 mb-4">Immerse yourself in the world's largest tropical rainforest with exotic wildlife and adventure.</p>
+                        <div class="flex items-center text-orange-500">
+                            <i class="fas fa-star mr-1"></i>
+                            <span class="font-semibold">4.8/5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination Card 4 -->
+                <div class="destination-card bg-white rounded-xl shadow-lg overflow-hidden transform transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&q=80" alt="Tokyo, Japan" class="h-48 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Tokyo, Japan</h3>
+                        <p class="text-gray-600 mb-4">Discover the perfect blend of ancient traditions and cutting-edge technology in Japan's capital.</p>
+                        <div class="flex items-center text-orange-500">
+                            <i class="fas fa-star mr-1"></i>
+                            <span class="font-semibold">4.9/5</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Travel Packages</h2>
+                <p class="text-gray-600 text-lg">Choose the perfect package for your adventure</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Basic Package -->
+                <div class="pricing-card bg-white rounded-xl shadow-lg border-2 border-gray-200 p-8 transform transition-all duration-300">
+                    <div class="text-center">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Basic Explorer</h3>
+                        <div class="text-5xl font-bold text-sky-500 my-6">
+                            $599
+                            <span class="text-lg text-gray-600 font-normal">/person</span>
+                        </div>
+                        <ul class="text-left space-y-4 mb-8">
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span class="text-gray-700">5 Days / 4 Nights</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span class="text-gray-700">3-Star Hotel</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span class="text-gray-700">Breakfast Included</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span class="text-gray-700">Airport Transfer</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span class="text-gray-700">City Tour</span>
+                            </li>
+                        </ul>
+                        <button onclick="openBookingModal('Basic Explorer', 599)" class="w-full bg-sky-500 hover:bg-sky-600 text-white font-bold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105">
+                            <span>Book Now</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Premium Package (Best Value) -->
+                <div class="pricing-card best-value bg-white rounded-xl shadow-2xl border-4 border-orange-500 p-8 transform transition-all duration-300 relative">
+                    <div class="absolute top-0 right-0 bg-orange-500 text-white px-4 py-1 rounded-bl-lg rounded-tr-lg font-bold">
+                        BEST VALUE
+                    </div>
+                    <div class="text-center">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Premium Adventure</h3>
+                        <div class="text-5xl font-bold text-orange-500 my-6">
+                            $1,299
+                            <span class="text-lg text-gray-600 font-normal">/person</span>
+                        </div>
+                        <ul class="text-left space-y-4 mb-8">
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span class="text-gray-700">7 Days / 6 Nights</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span class="text-gray-700">4-Star Hotel</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span class="text-gray-700">All Meals Included</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span class="text-gray-700">Airport Transfer</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span class="text-gray-700">Guided Tours</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span class="text-gray-700">Adventure Activities</span>
+                            </li>
+                        </ul>
+                        <button onclick="openBookingModal('Premium Adventure', 1299)" class="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105">
+                            <span>Book Now</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Luxury Package -->
+                <div class="pricing-card bg-white rounded-xl shadow-lg border-2 border-gray-200 p-8 transform transition-all duration-300">
+                    <div class="text-center">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Luxury Escape</h3>
+                        <div class="text-5xl font-bold text-sky-500 my-6">
+                            $2,499
+                            <span class="text-lg text-gray-600 font-normal">/person</span>
+                        </div>
+                        <ul class="text-left space-y-4 mb-8">
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span class="text-gray-700">10 Days / 9 Nights</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span class="text-gray-700">5-Star Resort</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span class="text-gray-700">Gourmet Dining</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span class="text-gray-700">Private Transfer</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span class="text-gray-700">Personal Guide</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span class="text-gray-700">Spa & Wellness</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-3"></i>
+                                <span class="text-gray-700">VIP Experiences</span>
+                            </li>
+                        </ul>
+                        <button onclick="openBookingModal('Luxury Escape', 2499)" class="w-full bg-sky-500 hover:bg-sky-600 text-white font-bold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105">
+                            <span>Book Now</span>
+                        </button>
+                    </div>
+                </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+        <div class="modal-content bg-white rounded-2xl shadow-2xl max-w-md w-full mx-4 transform transition-all">
+            <div class="bg-gradient-to-r from-sky-500 to-blue-600 text-white p-6 rounded-t-2xl">
+                <div class="flex justify-between items-center">
+                    <h2 class="text-2xl font-bold">Book Your Trip</h2>
+                    <button onclick="closeBookingModal()" class="text-white hover:text-gray-200 text-3xl leading-none">
+                        &times;
+                    </button>
+                </div>
+                <p id="packageName" class="mt-2 text-lg"></p>
+                <p id="packagePrice" class="text-xl font-bold mt-1"></p>
+            </div>
+            
+            <form id="bookingForm" class="p-6 space-y-4">
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Full Name</label>
+                    <input type="text" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500" placeholder="John Doe">
+                </div>
+                
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Email</label>
+                    <input type="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500" placeholder="john@example.com">
+                </div>
+                
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Phone Number</label>
+                    <input type="tel" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500" placeholder="+1 (555) 123-4567">
+                </div>
+                
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Travel Date</label>
+                    <input type="date" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500">
+                </div>
+                
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Number of Travelers</label>
+                    <select required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500">
+                        <option value="">Select...</option>
+                        <option value="1">1 Person</option>
+                        <option value="2">2 People</option>
+                        <option value="3">3 People</option>
+                        <option value="4">4 People</option>
+                        <option value="5+">5+ People</option>
+                    </select>
+                </div>
+                
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Special Requests (Optional)</label>
+                    <textarea class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500" rows="3" placeholder="Any special requirements or preferences..."></textarea>
+                </div>
+                
+                <button type="submit" class="w-full bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-600 hover:to-blue-700 text-white font-bold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105">
+                    Confirm Booking
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Contact Us</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-3 text-sky-400"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3 text-sky-400"></i>
+                            <span>info@wanderlusttravels.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-3 text-sky-400"></i>
+                            <span>123 Travel Street, Adventure City, AC 12345</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="hover:text-sky-400 transition-colors duration-300">Home</a></li>
+                        <li><a href="#destinations" class="hover:text-sky-400 transition-colors duration-300">Destinations</a></li>
+                        <li><a href="#packages" class="hover:text-sky-400 transition-colors duration-300">Packages</a></li>
+                        <li><a href="#" class="hover:text-sky-400 transition-colors duration-300">About Us</a></li>
+                        <li><a href="#" class="hover:text-sky-400 transition-colors duration-300">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social Media -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="social-icon bg-sky-500 hover:bg-sky-600 w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="social-icon bg-sky-400 hover:bg-sky-500 w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="social-icon bg-pink-500 hover:bg-pink-600 w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="social-icon bg-red-600 hover:bg-red-700 w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                    </div>
+                    <p class="mt-6 text-gray-400">Subscribe to our newsletter for exclusive deals and travel tips!</p>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400">&copy; 2026 sathish Travels. All rights reserved. | Designed with <i class="fas fa-heart text-red-500"></i> for travelers</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Booking Modal Functions
+        function openBookingModal(packageName, price) {
+            const modal = document.getElementById('bookingModal');
+            document.getElementById('packageName').textContent = packageName;
+            document.getElementById('packagePrice').textContent = '$' + price + ' per person';
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeBookingModal() {
+            const modal = document.getElementById('bookingModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('bookingModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeBookingModal();
+            }
+        });
+
+        // Handle form submission
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const packageName = document.getElementById('packageName').textContent;
+            const packagePrice = document.getElementById('packagePrice').textContent;
+            
+            // Show success message
+            alert('🎉 Booking Confirmed!\n\nPackage: ' + packageName + '\nPrice: ' + packagePrice + '\n\nThank you for choosing sathish Travels! We will contact you shortly to confirm your booking details.');
+            
+            // Reset form and close modal
+            this.reset();
+            closeBookingModal();
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.md\\:hidden button');
+        if (mobileMenuBtn) {
+            mobileMenuBtn.addEventListener('click', function() {
+                alert('Mobile menu - Add your mobile navigation here!');
+            });
+        }
+    </script>
+
+</body>
+</html>
